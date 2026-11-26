@@ -1,0 +1,1 @@
+Cuando entrenes el modelo personalizado, coloca aqui el archivo best.pt

@@ -1,0 +1,14 @@
+services:
+  semaforo-ia:
+    build: .
+    container_name: semaforo_yolo
+    env_file:
+      - .env
+    environment:
+      - MOSTRAR_VENTANA=False
+    devices:
+      - "/dev/video0:/dev/video0"
+      - "/dev/ttyACM0:/dev/ttyACM0"
+    volumes:
+      - ./modelos:/app/modelos
+    restart: unless-stopped

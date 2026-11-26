@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+runs/
+train/
+valid/
+test/
+modelos/best.pt
+modelos/version.txt
+*.zip

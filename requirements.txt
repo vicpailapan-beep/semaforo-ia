@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+pyserial
+slack-sdk
+supabase
+requests
+python-dotenv

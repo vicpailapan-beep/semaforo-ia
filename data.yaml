@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['ambulance', 'car', 'fire_truck', 'police']
+
+roboflow:
+  workspace: vicente-pailapan
+  project: emergency-vehicle-detection-yx3gh-fdbyl-4eqjy
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/vicente-pailapan/emergency-vehicle-detection-yx3gh-fdbyl-4eqjy/1
